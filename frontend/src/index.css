@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a0b; }
+::-webkit-scrollbar-thumb { background: #3d3d50; border-radius: 2px; }
+
+@keyframes waveform {
+  0%, 100% { height: 4px; }
+  50% { height: 20px; }
+}
+
+.speaking-bar {
+  animation: waveform 0.8s ease-in-out infinite;
+}
+
+.mic-active {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.3);
+}
