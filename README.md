@@ -1,4 +1,6 @@
 # Voice AI Agent
+Frontend: React+Typescript
+Backend:FastAPI
 
 Real-time voice agent with RAG  LiveKit +Deepgram + Groq + ChromaDB.
 Demo Video Link: https://youtu.be/WU8bPTr4gxI
